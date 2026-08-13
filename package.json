@@ -1,0 +1,22 @@
+{
+  "name": "js-practise",
+  "version": "1.0.0",
+  "description": "my first project on node js",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lerakrugliy/node-js-practise.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/lerakrugliy/node-js-practise/issues"
+  },
+  "homepage": "https://github.com/lerakrugliy/node-js-practise#readme"
+}
